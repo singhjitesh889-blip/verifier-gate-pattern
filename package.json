@@ -1,0 +1,13 @@
+{
+  "name": "verifier-gate-pattern",
+  "version": "1.0.0",
+  "description": "A minimal harness where a producer agent and a verifier agent never share context.",
+  "type": "module",
+  "scripts": {
+    "pass": "node src/run.mjs --clean",
+    "review": "node src/run.mjs --ambiguous",
+    "fail": "node src/run.mjs --bug"
+  },
+  "license": "MIT",
+  "author": "Jitesh Kumar Singh"
+}
